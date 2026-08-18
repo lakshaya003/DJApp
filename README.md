@@ -1,42 +1,67 @@
-# JUCE project
+# OtoDecks – DJ Audio Application
 
-Now with .jucer and cmake versions.
+A desktop DJ application developed in C++ using the JUCE framework as my final coursework project for Object-Oriented Programming.
 
-## Command-line cmake 
+## Overview
 
-To build with CMake purely in the terminal/ powershell etc., you can run the following commands:
+OtoDecks is a DJ-style audio application that allows users to load and play audio tracks using two independent decks.
 
-```
-cmake -B build .
-cmake --build build --config Debug # or Release
-```
-The exectable should appear in build/OtoDecks_artefacts 
+The project was developed to apply object-oriented programming concepts to a larger software application, including classes, encapsulation, object interaction and modular program design.
 
-## CMake and Visual Studio Code
+## Features
 
-My personal preference is to open the folder containing the CMakeLists.txt file in Visual Studio Code, and to use its CMake capabilities to manage the build. More info here:
+- Two independent DJ decks
+- Audio track loading and playback
+- Play, pause and stop controls
+- Track position and playback controls
+- Volume and speed controls
+- Waveform display
+- Playlist management
+- Interactive graphical user interface
+- Audio file handling
 
-https://code.visualstudio.com/
-https://github.com/microsoft/vscode-cmake-tools
+## Technologies
 
-## Generating IDE projects with CMake
+- C++
+- JUCE Framework
+- CMake
+- Projucer
+- Xcode
 
-Alternatively, you can use CMake to generate an IDE project for you, just like Projucer.
+## Object-Oriented Programming
 
-E.g. for windows/ Visual Studio Community 2022: 
+This project demonstrates the application of object-oriented programming concepts including:
 
-```
-cmake -G "Visual Studio Community 2022" -B build .
-# -> then open the .sln file in the build folder with Visual Studio
-```
-For macos/ Xcode:
+- Classes and objects
+- Encapsulation
+- Inheritance
+- Composition
+- Object interaction
+- Modular software design
+- Separation of responsibilities
 
-```
-cmake -G "Xcode" -B  build .
-# -> then open the Xcode project generated in the build folder with Xcode
-```
+The application is structured into separate components for audio playback, deck controls, playlist management, waveform display and the main application interface.
 
+## Project Structure
 
-See JUCE cmake examples here: 
-
-https://github.com/juce-framework/JUCE/tree/master/examples/CMake
+```text
+OtoDecks/
+│
+├── Source/
+│   ├── Main.cpp
+│   ├── MainComponent.cpp
+│   ├── MainComponent.h
+│   ├── DeckGUI.cpp
+│   ├── DeckGUI.h
+│   ├── DJAudioPlayer.cpp
+│   ├── DJAudioPlayer.h
+│   ├── PlaylistComponent.cpp
+│   ├── PlaylistComponent.h
+│   ├── WaveformDisplay.cpp
+│   ├── WaveformDisplay.h
+│   └── Track.h
+│
+├── JuceLibraryCode/
+├── OtoDecks.jucer
+├── CMakeLists.txt
+└── README.md
