@@ -45,7 +45,7 @@ The application is structured into separate components for audio playback, deck 
 ## Project Structure
 
 ```text
-OtoDecks/
+OtoDecks-DJApp/
 │
 ├── Source/
 │   ├── Main.cpp
