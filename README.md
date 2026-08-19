@@ -80,6 +80,8 @@ OtoDecks-DJApp/
 Clone the repository:
 ```bash
 git clone https://github.com/lakshaya003/OtoDecks-DJApp.git
+```
+```bash
 cd OtoDecks-DJApp
 ```
 Generate the Xcode project:
