@@ -80,18 +80,16 @@ OtoDecks-DJApp/
 Clone the repository:
 ```bash
 git clone https://github.com/lakshaya003/OtoDecks-DJApp.git
-```
-```bash
 cd OtoDecks-DJApp
 ```
 Generate the Xcode project:
-
+```bash
 cmake -G "Xcode" -B build .
-
+```
 Build the application:
-
+```bash
 cmake --build build --config Debug
-
+```
 The generated application will be located in the build directory.
 
 Alternatively, open the generated Xcode project in Xcode and run the application.
